@@ -1,0 +1,99 @@
+{
+  "username": "dmsprdnaa",
+  "shortName": "DIMAS",
+  "role": "Full Stack Developer building Cloud PaaS & web platforms",
+  "location": "Karawang, Indonesia",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "building StarShip, a fullstack Cloud PaaS & KVM control plane",
+      "date": "today"
+    },
+    {
+      "message": "refining Svelte 5 runes UI, Go workers & Redis Streams orchestration",
+      "date": "this week"
+    },
+    {
+      "message": "shipped automated Git push deploy & managed MySQL/PostgreSQL flow",
+      "date": "last month"
+    },
+    {
+      "message": "init: Informatics student & web builder, Karawang",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "Svelte",
+    "React",
+    "Node.js",
+    "Go",
+    "Laravel",
+    "PHP",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "MySQL",
+    "Redis",
+    "Docker",
+    "Nginx",
+    "Linux",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "starshipfe",
+      "url": "https://github.com/dmsprdnaa/starshipfe",
+      "description": "Frontend dashboard & landing page for StarShip Cloud PaaS built with Svelte.",
+      "language": "Svelte",
+      "languageColor": "#FF3E00",
+      "tags": ["Svelte 5", "TypeScript", "Tailwind"]
+    },
+    {
+      "name": "dmsprdnaa",
+      "url": "https://github.com/dmsprdnaa/dmsprdnaa",
+      "description": "Animated SVG contribution-square profile README with daily GitHub Actions sync.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["SVG", "Node.js", "Actions"]
+    },
+    {
+      "name": "starship-control-plan",
+      "url": "https://github.com/dmsprdnaa",
+      "description": "Control plane API managing deployments, billing, databases, and Proxmox KVM.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "tags": ["Go", "Redis", "PostgreSQL"]
+    },
+    {
+      "name": "starship-data-plane",
+      "url": "https://github.com/dmsprdnaa",
+      "description": "Container build & runtime worker orchestrating live builds and managed DBs.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "tags": ["Docker", "Nginx", "Workers"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://instagram.com/dmsprdnaa"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/dmsprdnaa"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/dmsprdnaa"
+    },
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:dimasputraperdana294@gmail.com"
+    }
+  ]
+}

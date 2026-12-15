@@ -1,80 +1,93 @@
-<!-- Header Banner Neubrutalism -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF6B00&height=180&section=header&text=Dimas%20Putra%20Perdana&fontSize=42&fontColor=000000&animation=fadeIn" width="100%" />
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <img alt="DIMAS - Full Stack Developer building Cloud PaaS &amp; web platforms" src="profile/cards/header-light.svg" width="100%">
+</picture>
+</p>
 
-<!-- Intro Badge & Subtitle -->
-<div align="center">
-  <br />
-  <img src="https://img.shields.io/badge/ROLE-INFORMATICS%20STUDENT-FFD600?style=for-the-badge&labelColor=000000&color=FFD600" alt="Student Badge" />
-  <img src="https://img.shields.io/badge/STACK-FULLSTACK%20DEVELOPER-FF6B00?style=for-the-badge&labelColor=000000&color=FF6B00" alt="Developer Badge" />
-  
-  <br /><br />
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <img alt="About dmsprdnaa" src="profile/cards/about-light.svg" width="100%">
+</picture>
+</p>
 
-  <p>
-    <b>Fullstack Web Developer Intern</b> & <b>Informatics Student</b> passionate about building scalable web applications, designing RESTful APIs, and developing robust enterprise systems.
-  </p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <img alt="Tech stack used by dmsprdnaa" src="profile/cards/stack-light.svg" width="100%">
+</picture>
+</p>
 
-  <a href="https://instagram.com/dmsprdnaa_">
-    <img src="https://img.shields.io/badge/Instagram-FF6B00?style=for-the-badge&logo=instagram&logoColor=000000&labelColor=FFD600" alt="Instagram" />
-  </a>
-  <a href="https://github.com/dmsprdnaa">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=FF6B00" alt="GitHub" />
-  </a>
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <img alt="GitHub stats for dmsprdnaa" src="profile/cards/stats-light.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <img alt="Most used languages by dmsprdnaa" src="profile/cards/languages-light.svg" width="49%">
+</picture>
+</p>
 
-<br />
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <img alt="Contribution streak for dmsprdnaa" src="profile/cards/streak-light.svg" width="100%">
+</picture>
+</p>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
+  <img alt="Featured projects" src="profile/cards/projects-heading-light.svg" width="100%">
+</picture>
+</p>
 
-### 🚀 Current Focus & Engineering
+<p align="center">
+<a href="https://github.com/dmsprdnaa/starshipfe"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg">
+  <img alt="starshipfe: Frontend dashboard &amp; landing page for StarShip Cloud PaaS built with Svelte." src="profile/cards/project-0-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/dmsprdnaa/dmsprdnaa"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <img alt="dmsprdnaa: Animated SVG contribution-square profile README with daily GitHub Actions sync." src="profile/cards/project-1-light.svg" width="49%">
+</picture></a>
+</p>
 
-* ⚙️ **Backend Architecture:** Deepening knowledge in RESTful APIs, clean architecture, & system optimization.
-* 🧱 **Fullstack Solutions:** Crafting robust apps using **Laravel**, **React**, **TypeScript**, and **Tailwind CSS**.
-* 💾 **Data Engineering:** Optimizing relational databases (**MySQL**) and designing efficient database schemas.
-* 🏗️ **Real-World Systems:** Developing **e-Procurement Platforms**, **Hotel Reservations**, and **Inventory Systems**.
-* 🔒 **Security & Workflows:** Implementing multi-role RBAC authentication, vendor management, & document generation (PDF/Export).
+<p align="center">
+<a href="https://github.com/dmsprdnaa"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <img alt="starship-control-plan: Control plane API managing deployments, billing, databases, and Proxmox KVM." src="profile/cards/project-2-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/dmsprdnaa"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <img alt="starship-data-plane: Container build &amp; runtime worker orchestrating live builds and managed DBs." src="profile/cards/project-3-light.svg" width="49%">
+</picture></a>
+</p>
 
----
+<p align="center">
+<a href="https://instagram.com/dmsprdnaa"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg">
+  <img alt="Instagram" src="profile/cards/link-0-light.svg" width="23%">
+</picture></a>
+<a href="https://github.com/dmsprdnaa"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+  <img alt="GitHub" src="profile/cards/link-1-light.svg" width="23%">
+</picture></a>
+<a href="https://linkedin.com/in/dmsprdnaa"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+  <img alt="LinkedIn" src="profile/cards/link-2-light.svg" width="23%">
+</picture></a>
+<a href="mailto:dimasputraperdana294@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+  <img alt="Email" src="profile/cards/link-3-light.svg" width="23%">
+</picture></a>
+</p>
 
-### 🧰 Tech Stack
-
-<div align="left">
-  <table border="2">
-    <tr>
-      <td width="160" bgcolor="#FFD600"><b><font color="#000000">Languages</font></b></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=php,js,ts,html,css" />
-      </td>
-    </tr>
-    <tr>
-      <td width="160" bgcolor="#FF6B00"><b><font color="#000000">Frameworks & Libs</font></b></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=laravel,react,tailwind,bootstrap" />
-      </td>
-    </tr>
-    <tr>
-      <td width="160" bgcolor="#FFFFFF"><b><font color="#000000">Databases & Tools</font></b></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman" />
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dmsprdnaa&show_icons=true&bg_color=FFD600&title_color=000000&text_color=000000&icon_color=000000&border_color=000000&include_all_commits=true&count_private=true" alt="Dimas GitHub Stats" />
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dmsprdnaa&layout=compact&langs_count=8&bg_color=FF6B00&title_color=000000&text_color=000000&border_color=000000" alt="Top Languages" />
-  <br /><br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dmsprdnaa&background=FFFFFF&title=000000&text=000000&sideicon=000000&border=000000&dates=000000&ring=FF6B00&fire=FF6B00&currStreakNum=000000" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <sub>Designed with 🧡 by <a href="https://github.com/dmsprdnaa">@dmsprdnaa</a></sub>
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <img alt="git push origin main - Everything up-to-date" src="profile/cards/footer-light.svg" width="100%">
+</picture>
+</p>

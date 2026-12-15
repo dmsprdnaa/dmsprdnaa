@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dmsprdnaa — GitHub Profile README Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0d1117; color: #e6edf3; }
+    .toolbar { position: sticky; top: 0; z-index: 10; display: flex; gap: 12px; align-items: center; justify-content: center; padding: 12px 20px; background: #161b22; border-bottom: 1px solid #30363d; }
+    button { border: 1px solid #30363d; background: #21262d; color: #f0f6fc; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    button.active { background: #e1141a; border-color: #e1141a; }
+    .stage { display: flex; flex-direction: column; align-items: center; gap: 36px; padding: 28px 16px 60px; }
+    .gh-col { width: 100%; max-width: 896px; padding: 24px; border-radius: 16px; border: 1px solid #30363d; }
+    .gh-col.dark { background: #0d1117; }
+    .gh-col.light { background: #ffffff; color: #1f2328; border-color: #d0d7de; }
+    .gh-badge { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.75; margin-bottom: 14px; }
+    .readme { display: flex; flex-direction: column; gap: 12px; }
+    .pair { display: flex; justify-content: space-between; align-items: flex-start; gap: 2%; }
+    img { display: block; height: auto; }
+    body[data-view="dark"] .gh-col.light { display: none; }
+    body[data-view="light"] .gh-col.dark { display: none; }
+  </style>
+</head>
+<body data-view="both">
+  <div class="toolbar">
+    <button class="active" onclick="setView('both', this)">Both Modes</button>
+    <button onclick="setView('dark', this)">Dark Mode</button>
+    <button onclick="setView('light', this)">Light Mode</button>
+  </div>
+  <main class="stage">
+    
+      <section class="gh-col dark">
+        <div class="gh-badge">GitHub Dark Mode Preview (896px)</div>
+        <div class="readme">
+          <img src="cards/header-dark.svg" style="width:100%" alt="header"/>
+          <img src="cards/about-dark.svg" style="width:100%" alt="about"/>
+          <img src="cards/stack-dark.svg" style="width:100%" alt="stack"/>
+          <div class="pair">
+            <img src="cards/stats-dark.svg" style="width:49%" alt="stats"/>
+            <img src="cards/languages-dark.svg" style="width:49%" alt="languages"/>
+          </div>
+          <img src="cards/streak-dark.svg" style="width:100%" alt="streak"/>
+          <img src="cards/projects-heading-dark.svg" style="width:100%" alt="projects-heading"/>
+          <div class="pair"><img src="cards/project-0-dark.svg" style="width:49%" alt="project-0"/><img src="cards/project-1-dark.svg" style="width:49%" alt="project-1"/></div><div class="pair"><img src="cards/project-2-dark.svg" style="width:49%" alt="project-2"/><img src="cards/project-3-dark.svg" style="width:49%" alt="project-3"/></div>
+          <div class="pair"><img src="cards/link-0-dark.svg" style="width:23.5%" alt="link-0"/><img src="cards/link-1-dark.svg" style="width:23.5%" alt="link-1"/><img src="cards/link-2-dark.svg" style="width:23.5%" alt="link-2"/><img src="cards/link-3-dark.svg" style="width:23.5%" alt="link-3"/></div>
+          <img src="cards/footer-dark.svg" style="width:100%" alt="footer"/>
+        </div>
+      </section>
+    
+    
+      <section class="gh-col light">
+        <div class="gh-badge">GitHub Light Mode Preview (896px)</div>
+        <div class="readme">
+          <img src="cards/header-light.svg" style="width:100%" alt="header"/>
+          <img src="cards/about-light.svg" style="width:100%" alt="about"/>
+          <img src="cards/stack-light.svg" style="width:100%" alt="stack"/>
+          <div class="pair">
+            <img src="cards/stats-light.svg" style="width:49%" alt="stats"/>
+            <img src="cards/languages-light.svg" style="width:49%" alt="languages"/>
+          </div>
+          <img src="cards/streak-light.svg" style="width:100%" alt="streak"/>
+          <img src="cards/projects-heading-light.svg" style="width:100%" alt="projects-heading"/>
+          <div class="pair"><img src="cards/project-0-light.svg" style="width:49%" alt="project-0"/><img src="cards/project-1-light.svg" style="width:49%" alt="project-1"/></div><div class="pair"><img src="cards/project-2-light.svg" style="width:49%" alt="project-2"/><img src="cards/project-3-light.svg" style="width:49%" alt="project-3"/></div>
+          <div class="pair"><img src="cards/link-0-light.svg" style="width:23.5%" alt="link-0"/><img src="cards/link-1-light.svg" style="width:23.5%" alt="link-1"/><img src="cards/link-2-light.svg" style="width:23.5%" alt="link-2"/><img src="cards/link-3-light.svg" style="width:23.5%" alt="link-3"/></div>
+          <img src="cards/footer-light.svg" style="width:100%" alt="footer"/>
+        </div>
+      </section>
+    
+  </main>
+  <script>
+    function setView(mode, btn) {
+      document.body.setAttribute('data-view', mode);
+      document.querySelectorAll('.toolbar button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
